@@ -8,9 +8,8 @@ from pathlib import Path
 # ==========================================
 # 1. LOAD TRAINED MODEL
 # ==========================================
-
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR.parent / "Model" / "churn_model.pkl"
+MODEL_PATH = BASE_DIR / "churn_model.pkl"
 
 model_data = joblib.load(MODEL_PATH)
 
