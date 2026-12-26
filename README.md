@@ -93,3 +93,11 @@ https://www.kaggle.com/datasets/blastchar/telco-customer-churn
 ## Disclaimer
 
 This project is developed for educational purposes. Predictions are estimates based on historical data and should not be treated as guarantees of customer behaviour.
+
+## Live Demo
+
+Try the deployed Customer Churn Prediction application:
+
+🚀 **[Open Live Application](https://customer-churn-prediction-2xhvv3llewtoydd9kzxdbd.streamlit.app)**
+
+The application allows users to enter customer details and receive an estimated churn probability and prediction.
